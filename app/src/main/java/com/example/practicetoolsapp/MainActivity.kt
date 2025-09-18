@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
             PracticeToolsAppTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = "Ens  3333",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
