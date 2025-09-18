@@ -33,7 +33,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
-        text = "Hello $name!",
+        text = "xin chào $name!",
         modifier = modifier
     )
 }
@@ -42,6 +42,6 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     PracticeToolsAppTheme {
-        Greeting("Android")
+        Greeting("THƯƠNG ÉN nhé chúc bạn 1 ngày làm việc vui vẻ")
     }
 }
